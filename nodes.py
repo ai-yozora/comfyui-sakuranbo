@@ -16,8 +16,8 @@ from . import client
 
 CATEGORY = "Sakuranbo AI"
 # Shown only while the model catalog cannot be reached, so the node still loads.
-FALLBACK_IMAGE_MODEL = "sakuranbo/cherryimage-1.0-pro"
-FALLBACK_VIDEO_MODEL = "sakuranbo/cherry-video-1.0-pro"
+FALLBACK_IMAGE_MODEL = "sakuranbo/sakuranbo-image-1.0-pro"
+FALLBACK_VIDEO_MODEL = "sakuranbo/sakuranbo-video-1.0-pro"
 
 IMAGE_SYNC_TIMEOUT_SECONDS = 120
 IMAGE_JOB_TIMEOUT_SECONDS = 15 * 60
